@@ -18493,5 +18493,20 @@
     "bonusNumber": 24,
     "firstWinAmount": 3637439250,
     "firstPrizeWinnerCount": 8
+  },
+  {
+    "drawNo": 1248,
+    "drawDate": "2026-10-31",
+    "numbers": [
+      16,
+      18,
+      27,
+      36,
+      38,
+      42
+    ],
+    "bonusNumber": 22,
+    "firstWinAmount": 1933658450,
+    "firstPrizeWinnerCount": 15
   }
 ]
