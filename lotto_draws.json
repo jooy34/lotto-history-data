@@ -18508,5 +18508,20 @@
     "bonusNumber": 22,
     "firstWinAmount": 1933658450,
     "firstPrizeWinnerCount": 15
+  },
+  {
+    "drawNo": 1249,
+    "drawDate": "2026-11-07",
+    "numbers": [
+      2,
+      11,
+      16,
+      25,
+      34,
+      35
+    ],
+    "bonusNumber": 14,
+    "firstWinAmount": 2025045509,
+    "firstPrizeWinnerCount": 14
   }
 ]
